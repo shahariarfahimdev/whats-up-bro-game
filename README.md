@@ -22,7 +22,7 @@ A personalized interactive arcade game created as a special gift for Mo.
 ## Run Locally
 
 ```bash
-cd whats-up-bro-game-code
+cd whats-up-bro-game-code/whats-up-bro-game
 npm install
 npm run dev
 ```
