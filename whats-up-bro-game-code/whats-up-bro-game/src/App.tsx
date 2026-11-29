@@ -22,6 +22,7 @@ function Router() {
     <RoutedErrorBoundary>
       <Switch>
         <Route path="/" component={Game} />
+        <Route path="/index.html" component={Game} />
         <Route component={NotFound} />
       </Switch>
     </RoutedErrorBoundary>
