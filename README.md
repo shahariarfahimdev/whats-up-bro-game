@@ -22,13 +22,14 @@ A personalized interactive arcade game created as a special gift for Mo.
 ## Run Locally
 
 ```bash
+cd whats-up-bro-game-code
 npm install
 npm run dev
 ```
 
 ## Live Game
 
-Coming soon.
+[Play What's Up Bro!!](https://shahariarfahimdev.github.io/whats-up-bro-game/index.html)
 
 ## Developer
 
